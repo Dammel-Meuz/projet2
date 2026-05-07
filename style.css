@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(102, 6, 6);
+    color: white;
+    align-items: baseline;
+    
+}
+
+.nav h2{
+    margin-right: 50px;
+    margin: 0 40px;
+}
+
+.lien ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    
+}
+
+.lien li{
+    padding: 15px;
+    font-weight: bold;
+}
+
+.button a{
+    text-decoration: none;
+    color:white;
+    font-weight: bold;
+    margin: 0 40px;
+}
