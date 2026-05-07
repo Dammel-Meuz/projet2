@@ -1,0 +1,24 @@
+/* junior */
+.junior{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #E5E7EB;
+}
+
+h1{
+    font-size: 100px;
+    color: #1354af;
+}
+
+h1 span1{
+    color: blue;
+}
+h1 span2{
+    color: white;
+}
+h1 span3{
+    color: red;
+}
